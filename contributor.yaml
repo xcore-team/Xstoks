@@ -1,0 +1,29 @@
+name: "xstock"
+description: "Plugin de gestion d'inventaire — Suivi multi-sites, logistique avancée et prévisions de demande."
+author: "Xcore team"
+email: "contact@xcorehub.dev"
+github: "https://github.com/xcore-team/xstock"
+license: "MIT"
+version: "0.1.0"
+
+contributors:
+  - name: "Eliezer Traore"
+    role: "Mainteneur principal"
+    github: "traoreera"
+    email: "traoreera@gmail.com"
+    areas:
+      - inventory-management
+      - logistics
+      - forecasting
+      - analytics
+      - sqlalchemy
+
+  - name: "Xcore"
+    role: "Organisation"
+    github: "xcore-team"
+    email: "xcore@xcorehub.dev"
+    areas:
+      - review
+      - merge
+      - architecture
+      - quality-assurance

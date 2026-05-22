@@ -1,0 +1,50 @@
+name: xstock
+version: 0.1.0
+author: xcore team's
+description: >
+  test est un gestionnaire de contenu (cms)
+  permettant la gestion de vos fichiers dans le
+  cloud regit par un rbac
+
+execution_mode: trusted
+entry_point: src/main.py
+framework_version: ">=2.0.0"
+
+#requires:
+#  - name: auth
+#    version: ">=0.1.0, <0.3.0"
+
+permissions:
+  - resource: "xpulse.publish"
+    actions: ["read", "write", "execute"]
+    effect: allow
+  - resource: "registry"
+    actions: ["*"]
+    effect: allow
+  - resource: "xflow.integration"
+    actions: ["*"]
+    effect: allow
+
+resources:
+  timeout_seconds: 10
+  max_memory_mb: 100
+  max_disk_mb: 90
+  rate_limit:
+    calls: 100
+    period_seconds: 60
+
+runtime:
+  health_check:
+    enabled: true
+    interval_seconds: 60
+    timeout_seconds: 3
+
+  retry:
+    max_attempts: 3
+    backoff_seconds: 3.0
+
+filesystem:
+  allowed_paths:
+    - data/
+  denied_paths:
+    - src/

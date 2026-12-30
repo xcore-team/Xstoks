@@ -2,9 +2,8 @@ name: xstock
 version: 0.1.0
 author: xcore team's
 description: >
-  test est un gestionnaire de contenu (cms)
-  permettant la gestion de vos fichiers dans le
-  cloud regit par un rbac
+  Gestion d'inventaire multi-sites : stocks, transferts, analyse ABC
+  et prévisions de demande.
 
 execution_mode: trusted
 entry_point: src/main.py
